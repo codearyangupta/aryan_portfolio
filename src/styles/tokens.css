@@ -1,0 +1,45 @@
+/* ============================================================
+   DESIGN TOKENS — Single Source of Truth from Figma
+   ============================================================ */
+:root {
+  /* Colors */
+  --bg-hero: #ffe6e6;
+  --bg-main: #ffe0e0;
+  --bg-paper: #ffc4c4;
+  --bg-hero-fade: rgba(255, 230, 230, 0.92);
+  --bg-card-glass: rgba(255, 224, 224, 0.2);
+
+  --maroon: #480000;
+  --maroon-glass: rgba(72, 0, 0, 0.75);
+  --crimson: #e5003d;
+  --orange: #fc4902;
+  --orange-pill: rgba(252, 73, 2, 0.28);
+  --coral-glow: #ff5757;
+  --peach-light: #ffdcd0;
+  --peach-muted: #ffc9b7;
+  --ink-black: #000000;
+  --ink-navy: #000112;
+  --white: #ffffff;
+
+  /* Typography */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono-alt: 'Iosevka Charon', monospace;
+  --font-script: 'Grand Hotel', cursive;
+  --font-outline: 'Grandstander', cursive;
+  --font-kosh: 'Gemunu Libre', sans-serif;
+  --font-gsans: 'Google Sans Flex', 'Inter', sans-serif;
+  --font-rounded: 'SF Pro Rounded', 'Nunito', ui-rounded, sans-serif;
+
+  /* Layout */
+  --canvas-width: 1440px;
+  --gutter: 80px;
+
+  /* Shadows & Radii */
+  --shadow-talk-card: 0px 4px 33px 0px rgba(72, 0, 0, 0.48);
+  --shadow-notebook: 0px 4px 60.1px 0px rgba(252, 73, 2, 0.25);
+  --shadow-notebook-inset: inset 0px 0px 36.1px 0px #e5003d;
+  --shadow-polaroid: 0px 4px 34.1px 0px rgba(0, 0, 0, 0.52);
+  --shadow-pill-inset: inset 0px -7px 30.1px 0px #ff5757;
+  --shadow-cta-text: 0px 4px 150px rgba(252, 73, 2, 0.4);
+}

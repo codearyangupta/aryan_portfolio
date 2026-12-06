@@ -1,0 +1,725 @@
+.about-section {
+  position: relative;
+  width: 100%;
+  background-color: transparent;
+  overflow: visible;
+  padding-top: min(44px, 3.056vw);
+}
+
+/* Decorative curves */
+.about-curve-orange {
+  position: absolute;
+  top: min(35px, 2.431vw);
+  left: 50%;
+  transform: translateX(max(-328px, -22.778vw));
+  width: min(1103.7px, 76.646vw);
+  height: min(1416.88px, 98.394vw);
+  pointer-events: none;
+  z-index: 0;
+  overflow: visible;
+}
+
+.about-curve-orange__img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  overflow: visible;
+}
+
+.about-curve-dark {
+  position: absolute;
+  top: min(441px, 30.625vw);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1605.16px, 111.469vw);
+  height: min(624.74px, 43.385vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 0;
+  overflow: visible;
+}
+
+.about-curve-dark__img {
+  width: min(1563.87px, 108.602vw);
+  height: auto;
+  aspect-ratio: 1611.47 / 487.784;
+  max-width: none;
+  transform: rotate(173.29deg);
+  overflow: visible;
+}
+
+.about-curve-bottom {
+  display: none;
+}
+
+.about-inner {
+  position: relative;
+  z-index: 2;
+  padding: 0 min(80px, 5.556vw);
+}
+
+.about-badge-wrap {
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   Tilted Notebook Stage (1440px desktop geometry, proportional min(px, vw))
+   ============================================================ */
+.notebook-stage {
+  position: relative;
+  height: min(920px, 63.889vw);
+  margin-top: max(-40px, -2.778vw);
+}
+
+.lanyard-wrap {
+  position: absolute;
+  top: max(-2px, -0.139vw);
+  left: min(185.81px, 12.903vw);
+  width: min(432.4px, 30.028vw);
+  height: min(388.3px, 26.965vw);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.lanyard-shadow,
+.lanyard-strap {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(413.38px, 28.707vw);
+  height: min(171.86px, 11.935vw);
+  max-width: none;
+  transform: translate(-50%, -50%) rotate(142.42deg) scaleY(-1);
+}
+
+.notebook-card {
+  position: absolute;
+  top: min(22px, 1.528vw);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1233.32px, 85.647vw);
+  height: min(852.11px, 59.174vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.notebook-card__shell {
+  position: relative;
+  width: min(1121.01px, 77.848vw);
+  height: min(565px, 39.236vw);
+  padding: min(40px, 2.778vw);
+  border-radius: min(25px, 1.736vw);
+  background-color: var(--maroon);
+  box-shadow: var(--shadow-notebook);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transform: rotate(-16deg);
+  overflow: hidden;
+}
+
+.notebook-card__inset-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: var(--shadow-notebook-inset);
+  pointer-events: none;
+  z-index: 6;
+}
+
+.notebook-page {
+  position: relative;
+  width: min(506px, 35.139vw);
+  height: min(485px, 33.681vw);
+  background-color: var(--bg-paper);
+  border-radius: min(19px, 1.319vw);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+/* Multicolor confetti / paper texture on left page matching Figma TEXTURE+NOISE */
+.notebook-page__confetti {
+  position: absolute;
+  inset: 0;
+  opacity: 0.72;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Ccircle cx='12' cy='16' r='2.1' fill='%23ff6b8b' opacity='0.55'/%3E%3Ccircle cx='44' cy='10' r='1.7' fill='%23ffa726' opacity='0.5'/%3E%3Ccircle cx='76' cy='24' r='2.3' fill='%237e57c2' opacity='0.4'/%3E%3Ccircle cx='28' cy='46' r='2.0' fill='%2326a69a' opacity='0.4'/%3E%3Ccircle cx='62' cy='52' r='1.8' fill='%23ef5350' opacity='0.5'/%3E%3Ccircle cx='16' cy='76' r='2.2' fill='%23ffb300' opacity='0.5'/%3E%3Ccircle cx='50' cy='80' r='1.6' fill='%2342a5f5' opacity='0.45'/%3E%3Ccircle cx='80' cy='70' r='2.0' fill='%23ab47bc' opacity='0.42'/%3E%3Cpath d='M36 28 l4 -3 l2 4 z' fill='%23e5003d' opacity='0.38'/%3E%3Cpath d='M68 38 l5 2 l-3 4 z' fill='%23fc4902' opacity='0.4'/%3E%3Cpath d='M10 56 l4 3 l-2 4 z' fill='%2366bb6a' opacity='0.38'/%3E%3C/svg%3E");
+  background-size: 90px 90px;
+}
+
+.notebook-page--left {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: min(22px, 1.528vw) min(26px, 1.806vw) min(20px, 1.389vw) min(37px, 2.569vw);
+}
+
+.notebook-left-footer {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: min(16px, 1.111vw);
+}
+
+.notebook-signature {
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: min(40px, 2.778vw);
+  line-height: 1;
+  letter-spacing: min(1.6px, 0.111vw);
+  color: var(--maroon);
+  -webkit-text-stroke: min(0.6px, 0.042vw) var(--maroon);
+  text-shadow: 0px 4px 50.7px var(--coral-glow);
+  white-space: nowrap;
+}
+
+.notebook-social-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.notebook-social-pin {
+  position: absolute;
+  left: max(-18px, -1.25vw);
+  top: 50%;
+  transform: translateY(-50%) rotate(162deg) scaleY(-1);
+  width: min(31px, 2.153vw);
+  height: min(15.5px, 1.076vw);
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* Spiral rings bridging pages */
+.notebook-rings {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(80px, 5.556vw);
+  height: min(417px, 28.958vw);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Right Page Content */
+.notebook-page--right {
+  padding: min(36px, 2.5vw) min(38px, 2.639vw) min(28px, 1.944vw) min(44px, 3.056vw);
+  display: flex;
+  flex-direction: column;
+  gap: min(14px, 0.972vw);
+}
+
+.notebook-bio {
+  font-family: var(--font-mono-alt);
+  font-weight: 500;
+  font-size: min(20px, 1.389vw);
+  line-height: 1.26;
+  color: var(--ink-black);
+}
+
+.notebook-columns {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: min(10px, 0.694vw);
+}
+
+.notebook-col--left {
+  width: min(218px, 15.139vw);
+  display: flex;
+  flex-direction: column;
+  gap: min(26px, 1.806vw);
+}
+
+.notebook-col--right {
+  width: min(202px, 14.028vw);
+  text-align: right;
+}
+
+.notebook-block {
+  display: flex;
+  flex-direction: column;
+  gap: min(8px, 0.556vw);
+}
+
+.notebook-heading {
+  font-family: var(--font-mono-alt);
+  font-weight: 700;
+  font-size: min(24px, 1.667vw);
+  line-height: 1.1;
+  color: var(--maroon);
+}
+
+.notebook-subheading {
+  font-family: var(--font-mono-alt);
+  font-weight: 700;
+  font-size: min(20px, 1.389vw);
+  line-height: 1.24;
+  color: var(--crimson);
+}
+
+.notebook-copy {
+  font-family: var(--font-mono-alt);
+  font-weight: 500;
+  font-size: min(20px, 1.389vw);
+  line-height: 1.05;
+  color: var(--ink-black);
+}
+
+.edu-item {
+  margin-bottom: min(8px, 0.556vw);
+}
+
+.edu-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Polaroid Desktop Overlay */
+.polaroid-inline-wrap {
+  display: none;
+}
+
+.polaroid-desktop-wrap {
+  position: absolute;
+  top: min(279.5px, 19.41vw);
+  left: min(169.57px, 11.776vw);
+  width: min(381.37px, 26.484vw);
+  height: min(410.26px, 28.49vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 7;
+  pointer-events: none;
+}
+
+.polaroid-card {
+  width: min(268px, 18.611vw);
+  height: min(327.71px, 22.758vw);
+  padding: min(12px, 0.833vw);
+  border-radius: min(25px, 1.736vw);
+  background-color: var(--maroon);
+  box-shadow: var(--shadow-polaroid);
+  transform: rotate(-24.99deg);
+  display: flex;
+}
+
+.polaroid-card__inner {
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-main);
+  border-radius: min(19px, 1.319vw);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.polaroid-card__img {
+  width: 102%;
+  height: 106%;
+  max-width: none;
+  object-fit: cover;
+  transform: rotate(0.34deg);
+}
+
+/* ============================================================
+   How I Design ?
+   ============================================================ */
+.design-process {
+  position: relative;
+  padding-top: min(96px, 6.667vw);
+  padding-bottom: 0;
+}
+
+.design-process__title {
+  font-family: var(--font-mono-alt);
+  font-weight: 400;
+  font-size: clamp(32px, 3.333vw, 48px);
+  line-height: normal;
+  letter-spacing: 1.92px;
+  color: var(--maroon);
+  -webkit-text-stroke: 0.6px var(--maroon);
+  text-decoration: underline;
+  text-underline-position: from-font;
+  text-align: center;
+  margin-bottom: min(72px, 5vw);
+}
+
+.design-process__layout {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: min(476px, 33.056vw);
+}
+
+.process-pills {
+  position: relative;
+  width: min(774px, 53.75vw);
+  padding-top: min(56px, 3.889vw);
+  padding-bottom: min(60px, 4.167vw);
+  padding-left: min(14px, 0.972vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  z-index: 6;
+}
+
+.process-pill-tilted-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(265.12px, 18.411vw);
+  height: min(182.55px, 12.677vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 6;
+}
+
+.process-pill--tilted {
+  transform: rotate(-23.6deg);
+  padding: min(22px, 1.528vw) min(46px, 3.194vw);
+  border: none !important;
+  box-shadow: var(--shadow-pill-inset);
+}
+
+.process-pills__row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.process-pill {
+  height: min(90px, 6.25vw);
+  border-radius: 63px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: min(32px, 2.222vw);
+  line-height: normal;
+  letter-spacing: min(1.28px, 0.089vw);
+  white-space: nowrap;
+  user-select: none;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.process-pill:hover {
+  transform: translateY(-3px);
+}
+
+.process-pill--tilted:hover {
+  transform: rotate(-21deg) translateY(-3px);
+}
+
+.process-pill--light {
+  background-color: var(--bg-main);
+  border: 2px solid var(--maroon);
+  color: var(--maroon);
+}
+
+.process-pill--dark {
+  background-color: var(--maroon);
+  border: 2px solid var(--maroon);
+  color: var(--bg-main);
+}
+
+.process-pill--orange {
+  background-color: var(--orange-pill);
+  color: var(--maroon);
+  border: none;
+}
+
+.process-pill--testing {
+  padding: min(21px, 1.458vw) min(86px, 5.972vw);
+}
+
+.process-pill--wireframing {
+  padding: min(21px, 1.458vw) min(59px, 4.097vw);
+}
+
+.process-pill--prototyping {
+  padding: min(21px, 1.458vw) min(61px, 4.236vw);
+}
+
+.process-pill--logo {
+  width: min(90px, 6.25vw);
+  height: min(90px, 6.25vw);
+  padding: min(16px, 1.111vw) min(10px, 0.694vw);
+}
+
+.process-pill--research {
+  padding: min(21px, 1.458vw) min(44px, 3.056vw);
+}
+
+.process-pill--persona {
+  padding: min(21px, 1.458vw) min(48px, 3.333vw);
+}
+
+.process-pill--flow {
+  padding: min(21px, 1.458vw) min(64px, 4.444vw);
+}
+
+/* Artist Robot bottom-right */
+.artist-robot-wrap {
+  position: absolute;
+  right: max(-80px, -5.556vw);
+  bottom: 0;
+  width: min(599px, 41.597vw);
+  height: min(490px, 34.028vw);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 97%);
+  mask-image: linear-gradient(to bottom, #000 72%, transparent 97%);
+}
+
+.artist-robot-img {
+  position: absolute;
+  left: -24.93%;
+  top: -0.03%;
+  width: 145.45%;
+  height: 100.05%;
+  max-width: none;
+  object-fit: cover;
+}
+
+.about-bottom-fade {
+  display: none;
+}
+
+/* Tablet Portrait & Mobile (< 900px): Clean stacked readable notebook & pills */
+@media (max-width: 899px) {
+  .about-section {
+    padding-top: 28px;
+  }
+
+  .about-inner {
+    padding: 0 24px;
+  }
+
+  .notebook-stage {
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .lanyard-wrap,
+  .polaroid-desktop-wrap,
+  .notebook-rings {
+    display: none;
+  }
+
+  .notebook-card {
+    position: static;
+    transform: none;
+    width: 100%;
+    height: auto;
+  }
+
+  .notebook-card__shell {
+    width: 100%;
+    height: auto;
+    transform: none;
+    flex-direction: column;
+    padding: 18px;
+    gap: 18px;
+    border-radius: 22px;
+  }
+
+  .notebook-page {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+  }
+
+  .notebook-page--left {
+    padding: 22px 18px;
+    gap: 18px;
+    align-items: center;
+  }
+
+  .polaroid-inline-wrap {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 58px 0 4px;
+  }
+
+  .polaroid-inline-lanyard {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-36%);
+    width: 180px;
+    height: 150px;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .polaroid-inline-lanyard__shadow,
+  .polaroid-inline-lanyard__strap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 175px;
+    height: 74px;
+    max-width: none;
+    transform: translate(-50%, -50%) rotate(142.42deg) scaleY(-1);
+  }
+
+  .polaroid-card--inline {
+    position: relative;
+    z-index: 2;
+    width: 210px;
+    height: 256px;
+    padding: 10px;
+    border-radius: 20px;
+    transform: rotate(-4deg);
+  }
+
+  .polaroid-card--inline .polaroid-card__inner {
+    border-radius: 14px;
+  }
+
+  .notebook-left-footer {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .notebook-signature {
+    font-size: 32px;
+    -webkit-text-stroke: 0.4px var(--maroon);
+  }
+
+  .notebook-social-pin {
+    display: none;
+  }
+
+  .notebook-page--right {
+    padding: 22px 18px;
+    gap: 18px;
+  }
+
+  .notebook-bio {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .notebook-columns {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .notebook-col--left,
+  .notebook-col--right {
+    width: 100%;
+    text-align: left;
+    gap: 18px;
+  }
+
+  .notebook-heading {
+    font-size: 20px;
+  }
+
+  .notebook-subheading,
+  .notebook-copy {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .design-process {
+    padding-top: 56px;
+    padding-bottom: 0;
+  }
+
+  .design-process__title {
+    font-size: clamp(32px, 7.5vw, 44px);
+    margin-bottom: 32px;
+  }
+
+  .design-process__layout {
+    flex-direction: column;
+    align-items: center;
+    min-height: auto;
+    gap: 28px;
+  }
+
+  .process-pills {
+    width: 100%;
+    padding: 0;
+    gap: 10px;
+  }
+
+  .process-pill-tilted-wrap {
+    position: static;
+    width: auto;
+    height: auto;
+  }
+
+  .process-pill--tilted {
+    transform: rotate(-4deg);
+    padding: 14px 32px;
+  }
+
+  .process-pills__row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .process-pill {
+    height: auto;
+    font-size: 23px;
+    padding: 12px 24px;
+  }
+
+  .process-pill--logo {
+    width: 68px;
+    height: 68px;
+    padding: 0;
+  }
+
+  .artist-robot-wrap {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    max-width: 420px;
+    height: 320px;
+    margin-top: 8px;
+  }
+
+  .artist-robot-img {
+    left: -10%;
+    width: 125%;
+  }
+
+  .about-bottom-fade {
+    width: 100%;
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-inner {
+    padding: 0 18px;
+  }
+
+  .notebook-left-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

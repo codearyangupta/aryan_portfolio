@@ -1,0 +1,71 @@
+.social-bar {
+  background-color: var(--maroon);
+  border: 1px solid var(--maroon);
+  border-radius: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-bar--card {
+  gap: min(5px, 0.347vw);
+  height: min(39.478px, 2.742vw);
+  padding: min(8px, 0.556vw) min(14px, 0.972vw) min(8px, 0.556vw) min(18px, 1.25vw);
+  width: min(177.235px, 12.308vw);
+  border-radius: min(13px, 0.903vw);
+}
+
+.social-bar--card .social-bar__icon {
+  width: min(18px, 1.25vw) !important;
+  height: min(18px, 1.25vw) !important;
+}
+
+.social-bar--footer {
+  gap: 12px;
+  height: 67px;
+  padding: 8px 14px 8px 18px;
+  width: 268px;
+}
+
+.social-bar__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+
+.social-bar__link:hover {
+  transform: translateY(-2px) scale(1.1);
+  opacity: 0.9;
+}
+
+.social-bar__icon {
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width: 899px) {
+  .social-bar--card {
+    gap: 5px;
+    height: 39.478px;
+    padding: 8px 14px 8px 18px;
+    width: 177.235px;
+    border-radius: 13px;
+  }
+
+  .social-bar--card .social-bar__icon {
+    width: 18px !important;
+    height: 18px !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .social-bar--footer {
+    width: auto;
+    max-width: 100%;
+    padding: 8px 14px;
+    gap: 10px;
+    height: 58px;
+  }
+}

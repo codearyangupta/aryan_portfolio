@@ -1,0 +1,156 @@
+.section-badge {
+  position: relative;
+  display: inline-block;
+  user-select: none;
+}
+
+.section-badge__frame {
+  position: relative;
+  border: 1.5px solid var(--ink-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Variant: FEATURED WORK (Figma Group 3 in Desktop - 5: box 278x88, pill 242x54) */
+.section-badge--featured {
+  padding: 10px 44px 42px 10px;
+}
+
+.section-badge--featured .section-badge__frame {
+  width: 278px;
+  height: 88px;
+  padding: 17px 18px;
+}
+
+.section-badge--featured .section-badge__pill {
+  width: 242px;
+  height: 54px;
+}
+
+.section-badge--featured .section-badge__handle {
+  width: 21.65px;
+  height: 21.65px;
+}
+
+.section-badge--featured .section-badge__cursor {
+  width: 37.44px;
+  height: 36.61px;
+  right: 0;
+  bottom: 0;
+}
+
+/* Variant: ABOUT ME (Figma Group 3 in Desktop - 7: box 213x88, pill 172x54) */
+.section-badge--about {
+  padding: 9.5px 33px 42px 9.5px;
+}
+
+.section-badge--about .section-badge__frame {
+  width: 213px;
+  height: 88px;
+  padding: 17px 20px;
+}
+
+.section-badge--about .section-badge__pill {
+  width: 172px;
+  height: 54px;
+}
+
+.section-badge--about .section-badge__handle {
+  width: 19px;
+  height: 19px;
+}
+
+.section-badge--about .section-badge__cursor {
+  width: 33px;
+  height: 32px;
+  right: 0;
+  bottom: 0;
+}
+
+.section-badge__pill {
+  background-color: var(--maroon);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-badge__text {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  font-size: 20px;
+  line-height: normal;
+  color: var(--white);
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+/* 4 Figma selection corner dots */
+.section-badge__handle {
+  position: absolute;
+  border-radius: 50%;
+  background-color: var(--bg-main);
+  border: 1.5px solid var(--ink-black);
+}
+
+.section-badge__handle--tl {
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+}
+
+.section-badge__handle--tr {
+  top: 0;
+  right: 0;
+  transform: translate(50%, -50%);
+}
+
+.section-badge__handle--bl {
+  bottom: 0;
+  left: 0;
+  transform: translate(-50%, 50%);
+}
+
+.section-badge__handle--br {
+  bottom: 0;
+  right: 0;
+  transform: translate(50%, 50%);
+}
+
+.section-badge__cursor {
+  position: absolute;
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  .section-badge--featured {
+    padding: 9px 32px 32px 9px;
+  }
+
+  .section-badge--featured .section-badge__frame {
+    width: 236px;
+    height: 76px;
+    padding: 12px 14px;
+  }
+
+  .section-badge--featured .section-badge__pill {
+    width: 208px;
+    height: 48px;
+  }
+
+  .section-badge--about .section-badge__frame {
+    width: 190px;
+    height: 76px;
+    padding: 12px 14px;
+  }
+
+  .section-badge--about .section-badge__pill {
+    width: 158px;
+    height: 48px;
+  }
+
+  .section-badge__text {
+    font-size: 17px;
+  }
+}
