@@ -148,14 +148,13 @@ export default function App() {
         });
 
         gsap.from('.process-pill', {
-          y: 24,
           opacity: 0,
           duration: 0.65,
-          stagger: 0.06,
+          stagger: 0.05,
           ease: 'power2.out',
           scrollTrigger: {
             trigger: '.process-pills',
-            start: 'top 85%',
+            start: 'top 88%',
             once: true,
           },
         });
@@ -239,9 +238,9 @@ export default function App() {
 
         gsap.fromTo(
           '[data-parallax="pill-tilted"]',
-          { y: 18 },
+          { y: 12 },
           {
-            y: -18,
+            y: -12,
             ease: 'none',
             scrollTrigger: {
               trigger: '.design-process',

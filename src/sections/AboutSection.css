@@ -311,7 +311,7 @@
 .design-process {
   position: relative;
   padding-top: min(96px, 6.667vw);
-  padding-bottom: 0;
+  padding-bottom: min(60px, 4.167vw);
 }
 
 .design-process__title {
@@ -333,14 +333,14 @@
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  min-height: min(476px, 33.056vw);
+  min-height: min(416px, 28.889vw);
 }
 
 .process-pills {
   position: relative;
-  width: min(774px, 53.75vw);
+  width: min(796px, 55.278vw);
   padding-top: min(56px, 3.889vw);
-  padding-bottom: min(60px, 4.167vw);
+  padding-bottom: min(16px, 1.111vw);
   padding-left: min(14px, 0.972vw);
   display: flex;
   flex-direction: column;
@@ -351,19 +351,18 @@
 
 .process-basket {
   position: absolute;
-  top: max(-51.5px, -3.576vw);
-  left: max(-100.5px, -6.979vw);
-  width: min(908.75px, 63.108vw);
-  height: auto;
-  aspect-ratio: 908.749 / 399.455;
+  bottom: 0;
+  left: max(-102px, -7.083vw);
+  width: min(932px, 64.722vw);
+  height: calc(100% + min(52px, 3.611vw));
   pointer-events: none;
   z-index: 1;
 }
 
 .process-pill-tilted-wrap {
   position: absolute;
-  top: 0;
-  left: 0;
+  top: min(8px, 0.556vw);
+  left: min(4px, 0.278vw);
   width: min(265.12px, 18.411vw);
   height: min(182.55px, 12.677vw);
   display: flex;
@@ -449,22 +448,22 @@
 }
 
 .process-pill--research {
-  padding: min(21px, 1.458vw) min(44px, 3.056vw);
+  padding: min(21px, 1.458vw) min(34px, 2.361vw);
 }
 
 .process-pill--persona {
-  padding: min(21px, 1.458vw) min(48px, 3.333vw);
+  padding: min(21px, 1.458vw) min(38px, 2.639vw);
 }
 
 .process-pill--flow {
-  padding: min(21px, 1.458vw) min(64px, 4.444vw);
+  padding: min(21px, 1.458vw) min(48px, 3.333vw);
 }
 
 /* Artist Robot bottom-right */
 .artist-robot-wrap {
   position: absolute;
   right: max(-80px, -5.556vw);
-  bottom: 0;
+  bottom: max(-60px, -4.167vw);
   width: min(599px, 41.597vw);
   height: min(490px, 34.028vw);
   overflow: hidden;

@@ -20,19 +20,16 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: clamp(36px, 2.9vw, 42px);
-  height: clamp(36px, 2.9vw, 42px);
+  width: clamp(38px, 3.05vw, 44px);
+  height: clamp(38px, 3.05vw, 44px);
   border-radius: 11px;
-  border: 1.5px solid rgba(105, 0, 0, 0.16);
-  box-shadow: 0 4px 14px rgba(72, 0, 0, 0.1);
   overflow: hidden;
   flex-shrink: 0;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.25s ease;
 }
 
 .hero-logo:hover {
   transform: scale(1.06);
-  box-shadow: 0 6px 18px rgba(72, 0, 0, 0.16);
 }
 
 .hero-logo img {
