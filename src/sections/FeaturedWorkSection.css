@@ -61,10 +61,6 @@
   animation: tickerMarquee 22s linear infinite;
 }
 
-.case-card:hover .case-card__ticker-marquee {
-  animation-play-state: paused;
-}
-
 .case-card__ticker-track {
   display: flex;
   align-items: center;
@@ -97,7 +93,7 @@
   align-items: stretch;
   justify-content: space-between;
   gap: min(24px, 1.667vw);
-  padding: min(6px, 0.417vw) min(6px, 0.417vw) min(6px, 0.417vw) min(21px, 1.458vw);
+  padding: 0 0 0 min(21px, 1.458vw);
 }
 
 /* Left column (413px at 1440px) */
@@ -107,7 +103,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: min(16px, 1.111vw) 0 min(18px, 1.25vw);
+  padding: min(22px, 1.528vw) 0 min(24px, 1.667vw);
 }
 
 .case-card__eyebrow {
@@ -162,15 +158,15 @@
   transform: translate(2px, -2px);
 }
 
-/* Right Mockup Box — exact 808:500 aspect fit inside card container */
+/* Right Mockup Box — flush to top (ticker), right, and bottom edges */
 .case-card__mockup {
   position: relative;
   flex: 1;
-  max-width: min(808px, 56.111vw);
-  aspect-ratio: 808 / 500;
+  max-width: min(816px, 56.667vw);
+  aspect-ratio: 816 / 504;
   height: auto;
-  border: 1px solid var(--maroon);
-  border-radius: min(20px, 1.389vw);
+  border-left: 1px solid var(--maroon);
+  border-radius: 0;
   overflow: hidden;
   background-color: #20317c;
 }
@@ -291,6 +287,7 @@
     max-width: 100%;
     height: auto;
     aspect-ratio: 808 / 518;
+    border: 1px solid var(--maroon);
     border-radius: 20px;
   }
 

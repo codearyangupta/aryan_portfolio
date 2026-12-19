@@ -186,10 +186,10 @@
 
 /* ============================================================
    Desktop & Tablet Landscape Hero Stage (1440px reference,
-   fits cleanly above the fold on 720p/900p/1080p screens)
+   fluidly proportional across 768px - 1439px with min(px, vw))
    ============================================================ */
 .hero-stage {
-  height: clamp(560px, calc(100svh - min(92px, 6.389vw)), 912px);
+  height: min(912px, 63.333vw);
   position: relative;
 }
 
@@ -207,7 +207,7 @@
   width: min(1281px, 88.958vw);
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: min(334px, 23.194vw, 34svh);
+  font-size: min(334px, 23.194vw);
   line-height: 1;
   letter-spacing: max(-6.68px, -0.464vw);
   color: var(--maroon);
@@ -218,12 +218,12 @@
 
 .hero-role {
   position: absolute;
-  top: min(298px, 20.694vw, 30svh);
+  top: min(298px, 20.694vw);
   left: min(82px, 5.694vw);
   width: min(1278px, 88.75vw);
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: min(236px, 16.389vw, 24svh);
+  font-size: min(236px, 16.389vw);
   line-height: 1;
   letter-spacing: min(9.44px, 0.656vw);
   text-transform: uppercase;
@@ -241,12 +241,11 @@
 
 .hero-visual {
   position: absolute;
-  bottom: 0;
+  top: min(249px, 17.292vw);
   left: 50%;
   transform: translateX(-50%);
-  width: min(1213px, 84.236vw, calc(68svh * 1213 / 683));
-  height: auto;
-  aspect-ratio: 1213 / 683;
+  width: min(1213px, 84.236vw);
+  height: min(683px, 47.431vw);
   z-index: 4;
   pointer-events: none;
 }
@@ -259,11 +258,11 @@
 
 .hero-bottom-fade {
   position: absolute;
-  bottom: max(-56px, -6svh);
+  top: min(831px, 57.708vw);
   left: 50%;
   transform: translateX(-50%);
   width: min(1227px, 85.208vw);
-  height: min(202px, 14.028vw, 22svh);
+  height: min(202px, 14.028vw);
   background: var(--bg-hero-fade);
   filter: blur(min(78px, 5.417vw));
   z-index: 6;
@@ -272,7 +271,7 @@
 
 .hero-bottom-bar {
   position: absolute;
-  bottom: clamp(22px, 3.8svh, 50px);
+  top: min(646px, 44.861vw);
   left: min(83px, 5.764vw);
   width: min(1275px, 88.542vw);
   display: flex;
@@ -296,9 +295,8 @@
   padding: min(11px, 0.764vw);
   border-radius: min(27px, 1.875vw);
   background: var(--maroon-glass);
-  border: 1px solid rgba(255, 220, 208, 0.16);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(6.65px);
+  -webkit-backdrop-filter: blur(6.65px);
   box-shadow: var(--shadow-talk-card);
   display: block;
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
@@ -593,7 +591,7 @@
 
   .hero-stage {
     height: auto;
-    padding: 8px 18px 28px;
+    padding: 16px 18px 36px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -608,7 +606,7 @@
   .hero-name {
     position: static;
     width: 100%;
-    font-size: clamp(58px, 18.8vw, 118px);
+    font-size: clamp(64px, 19.5vw, 118px);
     letter-spacing: -0.02em;
     line-height: 0.94;
   }
@@ -616,7 +614,7 @@
   .hero-role {
     position: static;
     width: 100%;
-    font-size: clamp(38px, 13.4vw, 82px);
+    font-size: clamp(42px, 13.8vw, 82px);
     letter-spacing: 0.04em;
     line-height: 1;
     margin-top: -4px;
@@ -625,13 +623,12 @@
   .hero-visual {
     position: relative;
     top: auto;
-    bottom: auto;
     left: auto;
     transform: none !important;
     width: 100%;
-    max-width: 390px;
+    max-width: 440px;
     height: auto;
-    margin-top: -16px;
+    margin-top: -20px;
     z-index: 4;
     -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
     mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
@@ -650,13 +647,12 @@
   .hero-bottom-bar {
     position: relative;
     top: auto;
-    bottom: auto;
     left: auto;
     width: 100%;
     flex-direction: column;
     align-items: stretch;
-    gap: 14px;
-    margin-top: 2px;
+    gap: 18px;
+    margin-top: 4px;
     z-index: 10;
   }
 
