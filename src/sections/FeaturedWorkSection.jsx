@@ -1,6 +1,5 @@
 import React from 'react';
 import SectionBadge from '../components/SectionBadge';
-import { FeaturedCurveSvg } from '../components/DecorativeCurves';
 import { PORTFOLIO_LINKS } from '../config/links';
 
 import koshMockup from '../assets/kosh-mockup.png';
@@ -13,10 +12,6 @@ const TICKER_ITEMS = Array.from({ length: 12 }, (_, idx) => idx);
 export default function FeaturedWorkSection() {
   return (
     <section id="work" className="featured-section">
-      {/* Background flowing swoosh curve */}
-      <div className="featured-curve-wrap" data-parallax="curve-featured" aria-hidden="true">
-        <FeaturedCurveSvg className="featured-curve-img" />
-      </div>
 
       <div className="featured-inner canvas-container">
         <div className="featured-badge-wrap" data-reveal="badge">

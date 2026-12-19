@@ -1,7 +1,7 @@
 import React from 'react';
 import SectionBadge from '../components/SectionBadge';
 import SocialBar from '../components/SocialBar';
-import { AboutDarkCurveSvg, AboutOrangeCurveSvg } from '../components/DecorativeCurves';
+import { AboutOrangeCurveSvg } from '../components/DecorativeCurves';
 
 import notebookRings from '../assets/notebook-rings.svg';
 import lanyardShadow from '../assets/lanyard-shadow.svg';
@@ -15,13 +15,9 @@ import './AboutSection.css';
 export default function AboutSection({ onMissingLink }) {
   return (
     <section id="about" className="about-section">
-      {/* Background decorative sweeping curves */}
+      {/* Background decorative orange curve */}
       <div className="about-curve-orange" data-parallax="curve-orange" aria-hidden="true">
         <AboutOrangeCurveSvg className="about-curve-orange__img" />
-      </div>
-
-      <div className="about-curve-dark" data-parallax="curve-about" aria-hidden="true">
-        <AboutDarkCurveSvg className="about-curve-dark__img" />
       </div>
 
       <div className="about-inner canvas-container">

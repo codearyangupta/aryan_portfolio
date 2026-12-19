@@ -196,17 +196,6 @@ export default function App() {
           },
         });
 
-        gsap.to('[data-parallax="curve-featured"]', {
-          y: -48,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: '.featured-section',
-            start: 'top bottom',
-            end: 'bottom top',
-            scrub: 1,
-          },
-        });
-
         gsap.to('[data-parallax="kosh-mockup"]', {
           y: -22,
           ease: 'none',
@@ -215,17 +204,6 @@ export default function App() {
             start: 'top bottom',
             end: 'bottom top',
             scrub: 0.8,
-          },
-        });
-
-        gsap.to('[data-parallax="curve-about"]', {
-          y: -44,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: '.about-section',
-            start: 'top bottom',
-            end: 'bottom top',
-            scrub: 1,
           },
         });
 

@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import { PORTFOLIO_LINKS } from '../config/links';
 
 import logoMark from '../assets/logo-mark.svg';
@@ -12,14 +12,36 @@ import heroAvatar from '../assets/hero-avatar.png';
 import './HeroSection.css';
 
 const NAV_ITEMS = [
-  { label: 'HOME', target: '#home' },
-  { label: 'WORK', target: '#work' },
-  { label: 'ABOUT ME', target: '#about' },
-  { label: 'CONTACT', target: '#contact' },
+  { num: '01', label: 'HOME', target: '#home' },
+  { num: '02', label: 'WORK', target: '#work' },
+  { num: '03', label: 'ABOUT ME', target: '#about' },
+  { num: '04', label: 'CONTACT', target: '#contact' },
 ];
 
 export default function HeroSection({ onNavigate, onMissingLink }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const headerRef = useRef(null);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return undefined;
+
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') setMobileMenuOpen(false);
+    };
+
+    const handleClickOutside = (e) => {
+      if (headerRef.current && !headerRef.current.contains(e.target)) {
+        setMobileMenuOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener('mousedown', handleClickOutside);
+    };
+  }, [mobileMenuOpen]);
 
   const handleNavClick = (e, target) => {
     e.preventDefault();
@@ -37,7 +59,7 @@ export default function HeroSection({ onNavigate, onMissingLink }) {
   return (
     <section id="home" className="hero-section">
       {/* Top Navigation */}
-      <header className="hero-header canvas-container">
+      <header ref={headerRef} className="hero-header canvas-container">
         <a
           href="#home"
           className="hero-logo"
@@ -79,33 +101,48 @@ export default function HeroSection({ onNavigate, onMissingLink }) {
 
           <button
             type="button"
-            className="hero-menu-toggle"
+            className={`hero-menu-toggle ${mobileMenuOpen ? 'is-open' : ''}`}
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen((prev) => !prev)}
           >
-            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            <span className="hamburger-lines" aria-hidden="true">
+              <span className="hamburger-line hamburger-line--top" />
+              <span className="hamburger-line hamburger-line--mid" />
+              <span className="hamburger-line hamburger-line--bot" />
+            </span>
           </button>
         </div>
 
-        {/* Mobile Drawer */}
+        {/* Enhanced Mobile Navigation Drawer */}
         {mobileMenuOpen && (
           <nav className="hero-mobile-nav" aria-label="Mobile navigation">
-            {NAV_ITEMS.map((item) => (
-              <a
-                key={item.target}
-                href={item.target}
-                className="hero-mobile-nav__link"
-                onClick={(e) => handleNavClick(e, item.target)}
-              >
-                {item.label}
-              </a>
-            ))}
+            <div className="hero-mobile-nav__header">
+              <span className="hero-mobile-nav__kicker">Navigation</span>
+              <span className="hero-mobile-nav__tag">PORTFOLIO’26</span>
+            </div>
+
+            <div className="hero-mobile-nav__list">
+              {NAV_ITEMS.map((item) => (
+                <a
+                  key={item.target}
+                  href={item.target}
+                  className="hero-mobile-nav__link"
+                  onClick={(e) => handleNavClick(e, item.target)}
+                >
+                  <span className="hero-mobile-nav__left">
+                    <span className="hero-mobile-nav__num">{item.num}</span>
+                    <span>{item.label}</span>
+                  </span>
+                  <ArrowUpRight size={18} className="hero-mobile-nav__arrow" aria-hidden="true" />
+                </a>
+              ))}
+            </div>
           </nav>
         )}
       </header>
 
-      {/* Main Hero Stage (Desktop exact geometry, responsive fluid below 1440px, stacked on mobile) */}
+      {/* Main Hero Stage */}
       <div className="hero-stage canvas-container">
         <div className="hero-typography">
           <h1 className="hero-name" data-parallax="hero-name">

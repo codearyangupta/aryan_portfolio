@@ -26,30 +26,6 @@
   overflow: visible;
 }
 
-.about-curve-dark {
-  position: absolute;
-  top: min(441px, 30.625vw);
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(1605.16px, 111.469vw);
-  height: min(624.74px, 43.385vw);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none;
-  z-index: 0;
-  overflow: visible;
-}
-
-.about-curve-dark__img {
-  width: min(1563.87px, 108.602vw);
-  height: auto;
-  aspect-ratio: 1611.47 / 487.784;
-  max-width: none;
-  transform: rotate(173.29deg);
-  overflow: visible;
-}
-
 .about-curve-bottom {
   display: none;
 }
@@ -620,8 +596,9 @@
   }
 
   .notebook-columns {
-    flex-direction: column;
-    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
   }
 
   .notebook-col--left,
@@ -647,15 +624,15 @@
   }
 
   .design-process__title {
-    font-size: clamp(32px, 7.5vw, 44px);
-    margin-bottom: 32px;
+    font-size: clamp(30px, 7.5vw, 44px);
+    margin-bottom: 28px;
   }
 
   .design-process__layout {
     flex-direction: column;
     align-items: center;
     min-height: auto;
-    gap: 28px;
+    gap: 24px;
   }
 
   .process-pills {
@@ -672,7 +649,7 @@
 
   .process-pill--tilted {
     transform: rotate(-4deg);
-    padding: 14px 32px;
+    padding: 12px 28px;
   }
 
   .process-pills__row {
@@ -682,13 +659,13 @@
 
   .process-pill {
     height: auto;
-    font-size: 23px;
-    padding: 12px 24px;
+    font-size: clamp(18px, 5vw, 23px);
+    padding: clamp(10px, 2.8vw, 12px) clamp(18px, 5.2vw, 24px);
   }
 
   .process-pill--logo {
-    width: 68px;
-    height: 68px;
+    width: clamp(56px, 16vw, 68px);
+    height: clamp(56px, 16vw, 68px);
     padding: 0;
   }
 
@@ -698,7 +675,7 @@
     bottom: auto;
     width: 100%;
     max-width: 420px;
-    height: 320px;
+    height: clamp(240px, 68vw, 320px);
     margin-top: 8px;
   }
 
@@ -713,9 +690,36 @@
   }
 }
 
+@media (max-width: 599px) {
+  .notebook-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .polaroid-card--inline {
+    width: clamp(176px, 54vw, 210px);
+    height: clamp(214px, 66vw, 256px);
+  }
+
+  .polaroid-inline-lanyard {
+    width: 160px;
+    height: 136px;
+  }
+
+  .polaroid-inline-lanyard__shadow,
+  .polaroid-inline-lanyard__strap {
+    width: 155px;
+    height: 65px;
+  }
+}
+
 @media (max-width: 480px) {
   .about-inner {
     padding: 0 18px;
+  }
+
+  .about-curve-orange {
+    opacity: 0.45;
   }
 
   .notebook-left-footer {

@@ -6,30 +6,6 @@
   padding: 46px 0 88px;
 }
 
-.featured-curve-wrap {
-  position: absolute;
-  top: 53px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(1614.31px, 112.1vw);
-  height: min(684.76px, 47.55vw);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none;
-  z-index: 0;
-  overflow: visible;
-}
-
-.featured-curve-img {
-  width: min(1563.87px, 108.6vw);
-  height: auto;
-  aspect-ratio: 1604.07 / 480.384;
-  max-width: none;
-  transform: rotate(170.98deg);
-  overflow: visible;
-}
-
 .featured-inner {
   position: relative;
   z-index: 2;
@@ -354,8 +330,12 @@
 }
 
 @media (max-width: 767px) {
+  .featured-section {
+    padding: 28px 0 48px;
+  }
+
   .featured-inner {
-    padding: 0 20px;
+    padding: 0 18px;
   }
 
   .case-card {
@@ -365,15 +345,15 @@
 
   .case-card__body {
     padding: 18px 16px 16px;
-    gap: 20px;
+    gap: 18px;
   }
 
   .case-card__eyebrow {
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .case-card__title {
-    font-size: 22px;
+    font-size: clamp(19px, 5.4vw, 23px);
     line-height: 1.22;
   }
 
@@ -389,25 +369,26 @@
   }
 
   .case-card__kosh {
-    font-size: 48px;
+    font-size: clamp(34px, 11vw, 52px);
   }
 
   .case-card__kosh--left {
-    left: 24px;
+    left: clamp(16px, 6vw, 24px);
   }
 
   .case-card__kosh--right {
-    right: 24px;
+    right: clamp(16px, 6vw, 24px);
   }
 
   .case-card__mockup-tag {
     top: 10px;
     right: 12px;
-    font-size: 12px;
+    font-size: clamp(11px, 3vw, 13px);
   }
 
   .case-card__mockup-caption {
-    font-size: 12px;
-    bottom: 10px;
+    font-size: clamp(10.5px, 2.9vw, 12.5px);
+    bottom: 9px;
+    padding: 0 10px;
   }
 }
