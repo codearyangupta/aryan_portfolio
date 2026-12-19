@@ -182,8 +182,9 @@
   width: 100%;
   display: flex;
   justify-content: center;
-  overflow: hidden;
-  height: 122px;
+  align-items: flex-start;
+  padding-top: 14px;
+  height: min(144px, 10vw);
   pointer-events: none;
   user-select: none;
 }
@@ -192,12 +193,11 @@
   font-family: var(--font-outline);
   font-weight: 900;
   font-size: clamp(54px, 13.89vw, 200px);
-  line-height: 0.9;
+  line-height: 1.08;
   letter-spacing: 0.04em;
   color: transparent;
   -webkit-text-stroke: clamp(1.8px, 0.28vw, 4px) var(--maroon);
   white-space: nowrap;
-  transform: translateY(6px);
 }
 
 /* Laptop (1024px - 1439px) */
@@ -226,7 +226,8 @@
   }
 
   .footer-watermark-wrap {
-    height: 86px;
+    height: 102px;
+    padding-top: 12px;
   }
 }
 
@@ -282,10 +283,7 @@
   }
 
   .footer-watermark-wrap {
-    height: clamp(42px, 11vw, 76px);
-  }
-
-  .footer-watermark {
-    transform: translateY(4px);
+    height: clamp(64px, 14.5vw, 98px);
+    padding-top: 10px;
   }
 }

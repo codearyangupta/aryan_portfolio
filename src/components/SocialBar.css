@@ -8,10 +8,10 @@
 }
 
 .social-bar--card {
-  gap: min(5px, 0.347vw);
+  gap: min(7px, 0.486vw);
   height: min(39.478px, 2.742vw);
-  padding: min(8px, 0.556vw) min(14px, 0.972vw) min(8px, 0.556vw) min(18px, 1.25vw);
-  width: min(177.235px, 12.308vw);
+  padding: min(8px, 0.556vw) min(16px, 1.111vw);
+  width: auto;
   border-radius: min(13px, 0.903vw);
 }
 
@@ -21,10 +21,10 @@
 }
 
 .social-bar--footer {
-  gap: 12px;
+  gap: 14px;
   height: 67px;
-  padding: 8px 14px 8px 18px;
-  width: 268px;
+  padding: 8px 20px;
+  width: auto;
 }
 
 .social-bar__link {
@@ -47,10 +47,10 @@
 
 @media (max-width: 899px) {
   .social-bar--card {
-    gap: 5px;
+    gap: 7px;
     height: 39.478px;
-    padding: 8px 14px 8px 18px;
-    width: 177.235px;
+    padding: 8px 16px;
+    width: auto;
     border-radius: 13px;
   }
 
@@ -64,8 +64,8 @@
   .social-bar--footer {
     width: auto;
     max-width: 100%;
-    padding: 8px 14px;
-    gap: 10px;
+    padding: 8px 16px;
+    gap: 12px;
     height: 58px;
   }
 }

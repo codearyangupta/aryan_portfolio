@@ -14,13 +14,12 @@ export const PORTFOLIO_LINKS = {
   caseStudyKosh:
     "https://www.behance.net/gallery/257795977/KOSH-Automated-Invoice-and-Inventory-management",
 
-  // Your Social Media Links (paste your full profile URLs inside the quotes)
+  // Your Social Media Links
   socials: {
-    twitter: "",   // e.g. "https://x.com/yourhandle"
-    instagram: "", // e.g. "https://instagram.com/yourhandle"
-    linkedin: "",  // e.g. "https://linkedin.com/in/yourhandle"
-    fiverr: "",    // e.g. "https://fiverr.com/yourhandle"
-    dribbble: "",  // e.g. "https://dribbble.com/yourhandle"
-    behance: "https://www.behance.net/", // e.g. "https://behance.net/yourhandle"
+    twitter: "https://x.com/aaryan_designs",
+    instagram: "https://www.instagram.com/__aryanguptaa_/?hl=en",
+    linkedin: "https://www.linkedin.com/in/aryan-gupta-248354338/",
+    dribbble: "https://dribbble.com/aaryangupta2509",
+    behance: "https://www.behance.net/",
   },
 };

@@ -302,9 +302,9 @@ export default function App() {
 
         gsap.fromTo(
           '[data-parallax="watermark"]',
-          { y: 34 },
+          { y: 24 },
           {
-            y: 4,
+            y: 0,
             ease: 'none',
             scrollTrigger: {
               trigger: '.footer-section',

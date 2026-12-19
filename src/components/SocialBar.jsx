@@ -4,14 +4,12 @@ import { PORTFOLIO_LINKS } from '../config/links';
 import iconX from '../assets/icon-x.svg';
 import iconInstagram from '../assets/icon-instagram.svg';
 import iconLinkedin from '../assets/icon-linkedin.svg';
-import iconFiverr from '../assets/icon-fiverr.svg';
 import iconDribbble from '../assets/icon-dribbble.svg';
 import iconBehance from '../assets/icon-behance.svg';
 
 import footerIconX from '../assets/footer-icon-x.svg';
 import footerIconInstagram from '../assets/footer-icon-instagram.svg';
 import footerIconLinkedin from '../assets/footer-icon-linkedin.svg';
-import footerIconFiverr from '../assets/footer-icon-fiverr.svg';
 import footerIconDribbble from '../assets/footer-icon-dribbble.svg';
 import footerIconBehance from '../assets/footer-icon-behance.svg';
 
@@ -21,7 +19,6 @@ const SOCIAL_ITEMS = [
   { key: 'twitter', label: 'X (Twitter)', cardIcon: iconX, footerIcon: footerIconX, wCard: 18, hCard: 18, wFooter: 27, hFooter: 28 },
   { key: 'instagram', label: 'Instagram', cardIcon: iconInstagram, footerIcon: footerIconInstagram, wCard: 20, hCard: 20, wFooter: 29, hFooter: 30 },
   { key: 'linkedin', label: 'LinkedIn', cardIcon: iconLinkedin, footerIcon: footerIconLinkedin, wCard: 18, hCard: 18, wFooter: 27, hFooter: 28 },
-  { key: 'fiverr', label: 'Fiverr', cardIcon: iconFiverr, footerIcon: footerIconFiverr, wCard: 20, hCard: 20, wFooter: 29, hFooter: 30 },
   { key: 'dribbble', label: 'Dribbble', cardIcon: iconDribbble, footerIcon: footerIconDribbble, wCard: 18, hCard: 18, wFooter: 27, hFooter: 28 },
   { key: 'behance', label: 'Behance', cardIcon: iconBehance, footerIcon: footerIconBehance, wCard: 20, hCard: 20, wFooter: 30, hFooter: 30 },
 ];
