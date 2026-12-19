@@ -1,7 +1,7 @@
 import React from 'react';
 import SectionBadge from '../components/SectionBadge';
 import SocialBar from '../components/SocialBar';
-import { AboutOrangeCurveSvg } from '../components/DecorativeCurves';
+import { AboutOrangeCurveSvg, SkillsBasketSvg } from '../components/DecorativeCurves';
 
 import notebookRings from '../assets/notebook-rings.svg';
 import lanyardShadow from '../assets/lanyard-shadow.svg';
@@ -157,6 +157,9 @@ export default function AboutSection({ onMissingLink }) {
 
           <div className="design-process__layout">
             <div className="process-pills" data-reveal="pills">
+              {/* Wireframe Basket cradling the skill pills */}
+              <SkillsBasketSvg className="process-basket" />
+
               {/* Tilted Design System pill */}
               <div className="process-pill-tilted-wrap" data-parallax="pill-tilted">
                 <div className="process-pill process-pill--dark process-pill--tilted">

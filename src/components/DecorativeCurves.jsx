@@ -25,3 +25,29 @@ export function AboutOrangeCurveSvg({ className = '' }) {
     </svg>
   );
 }
+
+/**
+ * Figma Vector 14: The maroon wireframe basket cradling the "How I Design ?"
+ * skill pills, with the top-left sloped handle extending seamlessly off the
+ * left viewport edge on both 1440px and wider monitors.
+ */
+export function SkillsBasketSvg({ className = '' }) {
+  return (
+    <svg
+      preserveAspectRatio="none"
+      overflow="visible"
+      viewBox="0 0 908.749 399.455"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-hidden="true"
+    >
+      <path
+        d="M-900 -225.35 L53.1476 14.757C58.3939 16.0793 62.2728 20.5127 62.8866 25.8882L104.051 386.429C104.8 392.996 110.358 397.955 116.967 397.955H875.596C882.277 397.955 887.87 392.89 888.532 386.241L896.29 308.254C896.657 304.564 898.581 301.207 901.58 299.027L907.867 294.455"
+        stroke="#480000"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}

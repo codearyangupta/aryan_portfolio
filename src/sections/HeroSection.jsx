@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { PORTFOLIO_LINKS } from '../config/links';
 
-import logoMark from '../assets/logo-mark.svg';
+import navIcon from '../assets/nav-icon.svg';
 import logoMarkLight from '../assets/logo-mark-light.svg';
 import iconArrowUpRight from '../assets/icon-arrow-up-right.svg';
 import iconArrowCircle from '../assets/icon-arrow-circle.svg';
@@ -66,7 +66,7 @@ export default function HeroSection({ onNavigate, onMissingLink }) {
           aria-label="Aryan Gupta Home"
           onClick={(e) => handleNavClick(e, '#home')}
         >
-          <img src={logoMark} alt="A. logo" width={33} height={35} />
+          <img src={navIcon} alt="A. logo" width={40} height={40} />
         </a>
 
         <nav className="hero-nav" aria-label="Primary navigation">

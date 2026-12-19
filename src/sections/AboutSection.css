@@ -345,8 +345,19 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: min(4px, 0.278vw);
   z-index: 6;
+}
+
+.process-basket {
+  position: absolute;
+  top: max(-51.5px, -3.576vw);
+  left: max(-100.5px, -6.979vw);
+  width: min(908.75px, 63.108vw);
+  height: auto;
+  aspect-ratio: 908.749 / 399.455;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .process-pill-tilted-wrap {
@@ -369,10 +380,12 @@
 }
 
 .process-pills__row {
+  position: relative;
+  z-index: 3;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: min(4px, 0.278vw);
 }
 
 .process-pill {
@@ -636,15 +649,53 @@
   }
 
   .process-pills {
+    position: relative;
     width: 100%;
-    padding: 0;
+    max-width: 660px;
+    padding: 20px 14px 20px;
     gap: 10px;
+    border: 2.5px solid var(--maroon);
+    border-top: none;
+    border-radius: 0 0 22px 22px;
+  }
+
+  .process-pills::before,
+  .process-pills::after {
+    content: '';
+    position: absolute;
+    background-color: var(--maroon);
+    pointer-events: none;
+  }
+
+  /* Left angled basket handle extending toward screen edge */
+  .process-pills::before {
+    top: -12px;
+    left: -2.5px;
+    width: 2.5px;
+    height: 16px;
+    transform: rotate(-10deg);
+    transform-origin: bottom center;
+  }
+
+  /* Right short curved lip tip */
+  .process-pills::after {
+    top: -2px;
+    right: -8px;
+    width: 8px;
+    height: 2.5px;
+    border-radius: 999px;
+    transform: rotate(-28deg);
+  }
+
+  .process-basket {
+    display: none;
   }
 
   .process-pill-tilted-wrap {
     position: static;
     width: auto;
     height: auto;
+    margin-bottom: 4px;
   }
 
   .process-pill--tilted {
