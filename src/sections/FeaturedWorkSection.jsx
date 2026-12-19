@@ -7,12 +7,24 @@ import iconArrowCircleLight from '../assets/icon-arrow-circle-light.svg';
 
 import './FeaturedWorkSection.css';
 
-const TICKER_ITEMS = Array.from({ length: 12 }, (_, idx) => idx);
+const TICKER_ITEMS = Array.from({ length: 10 }, (_, idx) => idx);
+
+function TickerGroup({ hidden = false }) {
+  return (
+    <div className="case-card__ticker-track" aria-hidden={hidden || undefined}>
+      {TICKER_ITEMS.map((i) => (
+        <React.Fragment key={i}>
+          <span>8 min read</span>
+          <span className="case-card__ticker-dot">•</span>
+        </React.Fragment>
+      ))}
+    </div>
+  );
+}
 
 export default function FeaturedWorkSection() {
   return (
     <section id="work" className="featured-section">
-
       <div className="featured-inner canvas-container">
         <div className="featured-badge-wrap" data-reveal="badge">
           <SectionBadge label="FEATURED WORK" variant="featured" />
@@ -22,15 +34,11 @@ export default function FeaturedWorkSection() {
           {/* Subtle Figma noise texture overlay */}
           <div className="case-card__noise" aria-hidden="true" />
 
-          {/* Top maroon ticker bar */}
+          {/* Top maroon ticker strip — continuous marquee animation */}
           <div className="case-card__ticker" aria-hidden="true">
-            <div className="case-card__ticker-track">
-              {TICKER_ITEMS.map((i) => (
-                <React.Fragment key={i}>
-                  <span>8 min read</span>
-                  {i < TICKER_ITEMS.length - 1 && <span>•</span>}
-                </React.Fragment>
-              ))}
+            <div className="case-card__ticker-marquee">
+              <TickerGroup />
+              <TickerGroup hidden />
             </div>
           </div>
 
@@ -65,7 +73,6 @@ export default function FeaturedWorkSection() {
                 src={koshMockup}
                 alt="KOSH Automated Invoice Generation and Inventory Monitoring System laptop mockup"
                 className="case-card__mockup-img"
-                data-parallax="kosh-mockup"
               />
 
               <div className="case-card__mockup-glow" aria-hidden="true" />

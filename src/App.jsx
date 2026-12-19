@@ -196,17 +196,6 @@ export default function App() {
           },
         });
 
-        gsap.to('[data-parallax="kosh-mockup"]', {
-          y: -22,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: '.case-card',
-            start: 'top bottom',
-            end: 'bottom top',
-            scrub: 0.8,
-          },
-        });
-
         gsap.to('[data-parallax="curve-orange"]', {
           y: 42,
           ease: 'none',
