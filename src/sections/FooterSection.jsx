@@ -1,7 +1,7 @@
 import React from 'react';
 import SocialBar from '../components/SocialBar';
 
-import navIcon from '../assets/nav-icon.svg';
+import logoMark from '../assets/logo-mark.svg';
 import footerTopBtn from '../assets/footer-top-btn.svg';
 import footerDivider from '../assets/footer-divider.svg';
 import footerArrowUpRight from '../assets/footer-arrow-up-right.svg';
@@ -25,7 +25,7 @@ export default function FooterSection({ onNavigate, onMissingLink }) {
             aria-label="Back to top"
             onClick={handleScrollTop}
           >
-            <img src={navIcon} alt="A. logo" width={40} height={40} />
+            <img src={logoMark} alt="A. logo" width={33} height={35} />
           </a>
 
           <button
