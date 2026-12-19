@@ -7,8 +7,8 @@
  */
 
 export const PORTFOLIO_LINKS = {
-  // Paste your Resume PDF or Google Drive link here when ready (e.g., "https://drive.google.com/...")
-  resume: "",
+  // Resume PDF served directly from public/Aryan_Gupta_Resume.pdf
+  resume: "/Aryan_Gupta_Resume.pdf",
 
   // Featured Case Study: KOSH
   caseStudyKosh:
